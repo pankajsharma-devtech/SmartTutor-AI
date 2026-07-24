@@ -1,0 +1,20 @@
+# SmartTutor AI - Streamlit Theme Settings
+#
+# This file controls how the app LOOKS (colors, font) without writing any CSS.
+# Streamlit reads this file automatically when the app starts.
+
+[theme]
+# Main color used for buttons, links, and highlights
+primaryColor = "#1E88E5"
+
+# Background color of the main content area
+backgroundColor = "#FFFFFF"
+
+# Background color of the sidebar and input boxes
+secondaryBackgroundColor = "#EAF3FC"
+
+# Color of normal text
+textColor = "#1A1A1A"
+
+# Font style for the whole app
+font = "sans serif"
